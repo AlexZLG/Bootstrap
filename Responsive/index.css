@@ -1,0 +1,74 @@
+
+.navbar {
+  background-color: #656569 !important;  /* Cambia este color como quieras */
+  padding-top: 0.4rem;   /* Achica el espacio superior */
+  padding-bottom: 0.4rem; /* Achica el espacio inferior */
+}
+
+/* Color del texto y enlaces */
+.navbar-brand, 
+.nav-link, 
+.navbar-toggler-icon {
+  color: #f8f9fa !important;  /* Texto claro sobre fondo oscuro */
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;  /* Amarillo Bootstrap */
+}
+
+/* Si querés achicar también la altura del input de búsqueda */
+.navbar .form-control {
+  height: 32px;
+  padding: 4px 8px;
+  font-size: 0.9rem;
+}
+
+
+main {
+  max-width: 1270px;
+  max-height: 1200px;
+  
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* === COLUMNAS === */
+.content-text p {
+  text-align: center;
+  
+  background-color: #F5F5F5;
+}
+
+/* === BOTONES LATERALES === */
+.btn-outline-secondary {
+  border-color: #ccc;
+  color: #333;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #ddd;
+  color: #000;
+}
+
+/* === OPCIONES EN PANTALLAS PEQUEÑAS === */
+#optsCollapse ul {
+  background-color: #fff;
+  border-top: 1px solid #ddd;
+}
+
+.list-group-item {
+  border: none;
+  border-bottom: 1px solid #eee;
+}
+
+  .rotating-text {
+      font-size: 1.2rem;
+      color: #555;
+      font-style: italic;
+      transition: opacity 0.5s ease-in-out;
+      opacity: 1;
+    }
+    .fade-out {
+      opacity: 0;
+    }
